@@ -1,0 +1,4 @@
+(executable
+ (public_name lob_engine)
+ (name main)
+ (libraries lob_engine))
